@@ -1,0 +1,4 @@
+$ build/BasicUT/Debug/BasicUT.exe --mode mass --in 2 --ct 4
+2 -> 0.907185
+
+Exit code: 0

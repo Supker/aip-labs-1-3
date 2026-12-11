@@ -1,0 +1,29 @@
+Temporary change: val * 0.45359237 => val * 0.5
+$ %USERPROFILE%\Documents\VSCode\University\АлгоритмизацияИпрограмм\Лабы\build\BasicUT\Debug\BasicUTRunner.exe
+[PASS] Length0
+[PASS] LengthZero0
+[PASS] Length1
+[PASS] LengthZero1
+[PASS] Length2
+[PASS] LengthZero2
+[PASS] Length3
+[PASS] LengthZero3
+[PASS] LengthNegative
+[PASS] LengthInvalidType
+[PASS] Mass0
+[PASS] MassZero0
+[PASS] Mass1
+[PASS] MassZero1
+[PASS] Mass2
+[PASS] MassZero2
+[PASS] Mass3
+[PASS] MassZero3
+[FAIL] Mass4: unexpected result
+[PASS] MassZero4
+[PASS] MassNegative
+[PASS] MassInvalidType
+[PASS] MassNan
+[PASS] MassInfinity
+Results: 23 passed, 1 failed
+
+Exit code: 1

@@ -1,0 +1,16 @@
+Версия MSBuild 18.13.1-1.26561.2+ed0dd0e9b для .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule %USERPROFILE%/Documents/VSCode/University/АлгоритмизацияИпрограмм/Лабы/.tmp/original/Benchmark/CMakeLists.txt
+  main.cpp
+  Timer.cpp
+  Создание кода...
+  Benchmark.vcxproj -> %USERPROFILE%\Documents\VSCode\University\АлгоритмизацияИпрограмм\Лабы\.tmp\original\build\Debug\Benchmark.exe
+  Building Custom Rule %USERPROFILE%/Documents/VSCode/University/АлгоритмизацияИпрограмм/Лабы/.tmp/original/Benchmark/CMakeLists.txt
+  testMain.cpp
+  Timer.cpp
+  Создание кода...
+  BenchmarkUTRunner.vcxproj -> %USERPROFILE%\Documents\VSCode\University\АлгоритмизацияИпрограмм\Лабы\.tmp\original\build\Debug\BenchmarkUTRunner.exe
+  Building Custom Rule %USERPROFILE%/Documents/VSCode/University/АлгоритмизацияИпрограмм/Лабы/.tmp/original/Benchmark/CMakeLists.txt
+
+Exit code: 0

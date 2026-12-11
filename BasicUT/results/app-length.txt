@@ -1,0 +1,4 @@
+$ build/BasicUT/Debug/BasicUT.exe --in 1500 --ct 0
+1500 -> 1.5
+
+Exit code: 0

@@ -1,0 +1,8 @@
+$ %USERPROFILE%\Documents\VSCode\University\АлгоритмизацияИпрограмм\Лабы\build\EnvironmentTest\Release\EnvironmentTest.exe
+EnvironmentTest OK
+Compiler: MSVC 1952
+C++ standard: 201703
+Build: Release
+Platform: 64 bit
+
+Exit code: 0

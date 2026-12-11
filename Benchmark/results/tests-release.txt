@@ -1,0 +1,64 @@
+$ %USERPROFILE%\Documents\VSCode\University\АлгоритмизацияИпрограмм\Лабы\build\Benchmark\Release\BenchmarkUTRunner.exe
+algorithm 0: 0.3 microseconds
+algorithm 1: 0 microseconds
+algorithm 2: 0.1 microseconds
+algorithm 3: 0 microseconds
+algorithm 4: 0.1 microseconds
+[PASS] empty
+algorithm 0: 0 microseconds
+algorithm 1: 0 microseconds
+algorithm 2: 0.1 microseconds
+algorithm 3: 0 microseconds
+algorithm 4: 0.1 microseconds
+[PASS] one
+algorithm 0: 0 microseconds
+algorithm 1: 0.1 microseconds
+algorithm 2: 0 microseconds
+algorithm 3: 0.1 microseconds
+algorithm 4: 0.1 microseconds
+[PASS] two
+algorithm 0: 0.2 microseconds
+algorithm 1: 0.2 microseconds
+algorithm 2: 0.1 microseconds
+algorithm 3: 0.2 microseconds
+algorithm 4: 0.1 microseconds
+[PASS] duplicates
+algorithm 0: 1066.7 microseconds
+algorithm 1: 565.5 microseconds
+algorithm 2: 109.4 microseconds
+algorithm 3: 1403.7 microseconds
+algorithm 4: 52.3 microseconds
+[PASS] int
+algorithm 0: 99.4 microseconds
+algorithm 1: 64.8 microseconds
+algorithm 2: 11.1 microseconds
+algorithm 3: 94.7 microseconds
+algorithm 4: 11.9 microseconds
+[PASS] double
+algorithm 0: 438.1 microseconds
+algorithm 1: 269.1 microseconds
+algorithm 2: 222.7 microseconds
+algorithm 3: 182.7 microseconds
+algorithm 4: 36.1 microseconds
+[PASS] string
+algorithm 0: 75 microseconds
+algorithm 1: 0.4 microseconds
+algorithm 2: 0.4 microseconds
+algorithm 3: 112.2 microseconds
+algorithm 4: 3.2 microseconds
+[PASS] order1
+algorithm 0: 82.9 microseconds
+algorithm 1: 40.2 microseconds
+algorithm 2: 38.9 microseconds
+algorithm 3: 119.8 microseconds
+algorithm 4: 5.5 microseconds
+[PASS] order2
+algorithm 0: 78.2 microseconds
+algorithm 1: 38.2 microseconds
+algorithm 2: 1.3 microseconds
+algorithm 3: 112.6 microseconds
+algorithm 4: 2.9 microseconds
+[PASS] order3
+Results: 10 passed, 0 failed
+
+Exit code: 0

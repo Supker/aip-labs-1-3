@@ -1,0 +1,7 @@
+$ build/BasicUT/Debug/BasicUT.exe --mode mass --in -1 --ct 0
+Error: Input must be finite and non-negative
+BasicUT [--mode length|mass] --in <number> --ct <type>
+length: 0=mm->m, 1=cm->m, 2=dm->m, 3=m->km
+mass: 0=mg->g, 1=g->kg, 2=kg->t, 3=t->kg, 4=lb->kg
+
+Exit code: 1
